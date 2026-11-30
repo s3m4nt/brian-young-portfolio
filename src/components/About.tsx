@@ -56,7 +56,7 @@ export function About() {
             ships.
           </p>
           <p>
-            That design instinct shows up beyond the code, too: visual identity work and video editing, and translating Figma files into
+            That design instinct shows up beyond the code, too: visual identity work, video editing, and translating Figma files into
             production myself rather than handing that off. It also means
             sitting across the table from product, marketing, and QA, not just
             engineering, so what ships actually matches what was intended.
