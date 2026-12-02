@@ -23,11 +23,7 @@ const stack = [
   {
     label: "Engineering Practices",
     value:
-      "Frontend Architecture, Component Design, Full-stack Development, REST APIs, Accessibility (ADA/WCAG), SEO Best Practices, Agile/Scrum, Code Reviews, Technical Mentorship",
-  },
-  {
-    label: "Additional",
-    value: "SQL",
+      "Frontend Architecture, Component Design, REST APIs, Accessibility (ADA/WCAG), SEO Best Practices, Agile/Scrum, Code Reviews, Technical Mentorship",
   },
 ];
 
