@@ -102,6 +102,27 @@
   -webkit-tap-highlight-color: transparent;
   transform: scale(0.92);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+/* Expand badge. Always visible, so the thumbnail reads as a control on touch
+   as well as on hover. */
+.thumb::after {
+  content: "";
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 3px;
+  background-color: var(--accent2);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e0e12' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3H3v6'/%3E%3Cpath d='M15 21h6v-6'/%3E%3Cpath d='M3 3l7 7'/%3E%3Cpath d='M21 21l-7-7'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 17px 17px;
+  opacity: 0.92;
+  pointer-events: none;
+  transition: opacity 0.25s, transform 0.25s;
 }
 
 .thumb:focus-visible {
@@ -131,6 +152,12 @@
 
   .row:hover .thumb {
     transform: scale(1);
+  }
+
+  .row:hover .thumb::after,
+  .thumb:hover::after {
+    opacity: 1;
+    transform: scale(1.08);
   }
 }
 

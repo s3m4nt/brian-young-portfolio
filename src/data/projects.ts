@@ -25,6 +25,45 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "muralista",
+    title: "Muralista Studio",
+    role: "Design, development & architecture",
+    subtitle: "Public site and private project workspace \u00b7 Next.js 16, Supabase",
+    impact:
+      "Replaces a binder of PDFs with one source of truth: wall measurements, surface conditions, schedules, status and approvals, each editable in place and attributed to whoever changed it.",
+    tags: "Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS v4 with design tokens, PostgreSQL / Supabase, Row Level Security, Supabase Auth, Vitest, Vercel",
+    note: "In progress. Built for a middle-school mural project, the pilot for a proposed ten-school district initiative.",
+    links: [
+      { label: "muralista.vercel.app", href: "https://muralista.vercel.app" },
+      {
+        label: "github.com/s3m4nt/muralista-studio",
+        href: "https://github.com/s3m4nt/muralista-studio",
+      },
+    ],
+    image: {
+      src: "/images/projects/muralista.jpg",
+      width: 729,
+      height: 378,
+      alt: "Muralista Studio homepage: a school building with a mural of oversized flowers behind the headline Transforming walls. Inspiring communities.",
+    },
+    lightboxImages: [
+      {
+        src: "/images/projects/muralista-full.jpg",
+        width: 1399,
+        height: 725,
+        alt: "Muralista Studio homepage with the signed-in navigation, hero headline and the Schools, Libraries, Parks and Civic Spaces row",
+        caption: "Public site",
+      },
+      {
+        src: "/images/projects/muralista-workspace.jpg",
+        width: 1148,
+        height: 650,
+        alt: "The project workspace: wall surfaces for the Bradshaw Mountain project, each measurement editable in place, widths and heights recorded as ranges with a measurements-verified checkbox, and a project status of Proposed",
+        caption: "Project workspace",
+      },
+    ],
+  },
+  {
     id: "promo-system",
     title: "Promo & marketing",
     role: "Frontend development · Tailored Brands",
